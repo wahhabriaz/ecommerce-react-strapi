@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_product_variations",
+  "info": {
+    "displayName": "Variation",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "sku": {
+      "type": "string"
+    },
+    "price": {
+      "type": "decimal"
+    },
+    "stock": {
+      "type": "integer"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "attributes": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}
